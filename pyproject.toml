@@ -1,0 +1,19 @@
+[project]
+name = "agent-sdk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "amad-khaly-diallo", email = "khalyamad.d@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "claude-agent-sdk>=0.2.190",
+]
+
+[project.scripts]
+agent-sdk = "agent_sdk:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
